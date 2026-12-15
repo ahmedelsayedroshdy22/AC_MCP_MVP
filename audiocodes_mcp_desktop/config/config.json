@@ -1,0 +1,19 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "transport": "streamable-http"
+  },
+  "security": {
+    "authentication": true
+  },
+  "devices": [
+    {
+      "id": "HI",
+      "name": "Zayed-SBC",
+      "base_url": "http://192.168.1.28",
+      "username": "Admin",
+      "verify_tls": false
+    }
+  ]
+}
